@@ -1,31 +1,20 @@
-### Hi, I'm Sean 👋
+### Hi, I’m Sean 👋
 
-I'm a final-year Advanced Computing (R&D) Honours student at **The Australian National University**, graduating in December 2026. I work on systems software: crash-consistent storage, compilers, and concurrent network services.
+I studied Advanced Computing at the Australian National University in Canberra. I’m especially interested in systems programming, compilers and developer tools.
 
-#### Right now
+### Recent projects
 
-- 🔬 **Research assistant at ANU:** building crash-consistent durable state across memory tiers. That means a write-ahead log and a persistent region allocator behind one persistence interface, covering both byte-addressable and block-backed media. It's written in [Virgil](https://github.com/titzer/virgil) inside the Wizard research VM.
-- 🧠 **[virgil-language-server](https://github.com/SaltedTan/virgil-language-server):** a Language Server for Virgil, written in Virgil on top of the compiler's own parser and type checker. Diagnostics, go-to-definition, and hover in Neovim and VS Code.
-- 🔋 **[CellKeeper](https://github.com/SaltedTan/CellKeeper):** an open-source macOS menu-bar app for transparent, safety-first battery charge management. The charging policy engine is kept separate from the hardware and covered by 1,300+ tests.
+**[Fewer Keys](https://fewerkeys.pages.dev/)** · Solve a Vim editing puzzle, then step through the shortest known solution one keystroke at a time. The tests compare the editor with Neovim after each key, catching differences in cursor position or mode even when the text matches.
 
-#### Selected projects
+**[diskwhy](https://github.com/SaltedTan/diskwhy)** · Find out what’s filling a Linux disk and what’s safe to remove. Before removing a Git worktree, diskwhy checks for uncommitted changes and unpushed work. One Rust engine powers the terminal UI, JSON CLI and MCP server.
 
-| Project | What it is |
-| :-- | :-- |
-| [**traffic‑warden**](https://github.com/SaltedTan/traffic-warden)<br><sub>Rust&nbsp;·&nbsp;Tokio&nbsp;·&nbsp;Axum</sub> | Concurrent HTTP reverse proxy with token-bucket rate limiting, round-robin load balancing, health-checked failover, and streamed bodies. Lock striping cut the rate limiter's hot path from ~25 ms to ~3 ms at 8 threads. |
-| [**sysy‑compiler**](https://github.com/SaltedTan/sysy-compiler)<br><sub>C++17&nbsp;·&nbsp;Flex&nbsp;·&nbsp;Bison</sub> | Compiler for SysY, a subset of C: Flex/Bison parsing, a polymorphic AST, Koopa IR, and a two-pass RV32I backend. |
-| [**courtside‑alpha**](https://github.com/SaltedTan/courtside-alpha)<br><sub>Rust&nbsp;·&nbsp;Next.js&nbsp;·&nbsp;Python</sub> | Paper-trading system for live NBA prediction markets, built at UNIHACK 2026 in a team of two. I built the Rust execution engine and the Next.js dashboard; my teammate built the model. |
+### Systems and language tools
 
-#### Tools I reach for
+- **[Traffic Warden](https://github.com/SaltedTan/traffic-warden)** · A streaming Rust reverse proxy. I replaced a single lock in the rate limiter with 64 shards to reduce contention.
+- **[SysY compiler](https://github.com/SaltedTan/sysy-compiler)** · A C++ compiler that translates a subset of C to RISC-V assembly via Koopa IR.
+- **[Virgil Language Server](https://github.com/SaltedTan/virgil-language-server)** · An unofficial server that uses Virgil’s own compiler to bring diagnostics, navigation and rename to Neovim and VS Code.
+- **[lspcheck](https://github.com/SaltedTan/lspcheck)** · A Rust tool that checks language servers against the Language Server Protocol. A deliberately faulty server tests the checker itself.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,cs,java,py,ts,swift,react,nextjs,fastapi,dotnet,postgres,redis,linux,docker,git,wasm&perline=9" alt="Rust, C, C++, C#, Java, Python, TypeScript, Swift, React, Next.js, FastAPI, .NET, PostgreSQL, Redis, Linux, Docker, Git, WebAssembly" />
-</p>
+I wrote Traffic Warden and the SysY compiler by hand. For the other four projects, I came up with the ideas, co-designed the tools with AI and directed coding agents through implementation.
 
-#### Previously
-
-Co-founder & full-stack developer at Pookie Platforms · .NET intern at Sarawak Information Systems (SAINS) · Internal VP and Tech Lead at GDG on Campus ANU, where I co-built a [campus AR scavenger hunt](https://github.com/fishchimp/AR-Scavenger-Hunt) · Lead instructor at OzCode Academy
-
-#### Get in touch
-
-Happy to chat about systems, compilers, or research. Find me on [LinkedIn](https://www.linkedin.com/in/sean-huan-zhi-tan/).
+[Find me on LinkedIn](https://www.linkedin.com/in/sean-huan-zhi-tan/) · Happy to talk about systems, compilers and developer tools.
